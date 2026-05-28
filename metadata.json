@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Editor",
+  "description": "An interactive, high-fidelity AI-powered video editing workspace to trim clips, generate AI background music, synthesize voiceovers, and auto-sync custom recordings.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
